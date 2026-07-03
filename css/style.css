@@ -466,14 +466,15 @@ section { padding: 80px 0; }
   text-align: center;
   box-shadow: var(--shadow);
 }
-.team-photo-placeholder {
-  background: var(--gray-light);
+.team-photo {
+  width: 100%;
   border-radius: var(--radius-sm);
-  padding: 48px 24px;
   margin-bottom: 16px;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+  max-height: 340px;
 }
-.team-emoji { font-size: 4rem; display: block; margin-bottom: 8px; }
-.team-photo-placeholder p { color: var(--gray); font-size: 0.85rem; margin: 0; }
 .team-names {
   font-family: 'Syne', sans-serif;
   font-size: 1rem;
