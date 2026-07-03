@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Cleaning | WNY Bin Bros</title>
+  <meta name="description" content="Book your bin cleaning with WNY Bin Bros in Williamsville and Amherst, NY. Pick your plan, tell us your address, and we'll handle the rest." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="sticky-cta" aria-label="Quick booking">
+    <a href="#booking-form" class="btn btn-lime">Jump to Form</a>
+    <a href="sms:+17165550199?body=Hi%2C%20I%27d%20like%20to%20book%20a%20bin%20cleaning!" class="btn btn-outline-white">Text to Book</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="WNY Bin Bros home">
+        <span class="logo-mark">🪣</span>
+        <span class="logo-text">WNY Bin Bros</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="booking.html" class="btn btn-lime nav-cta" aria-current="page">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="booking-hero">
+      <div class="container">
+        <p class="eyebrow" style="color: var(--lime);">Lock in your spot</p>
+        <h1>Book a Bin Cleaning</h1>
+        <p>Fill out the form below and we'll confirm your appointment by text. Takes about 60 seconds.</p>
+      </div>
+    </section>
+
+    <section class="booking-section">
+      <div class="container">
+        <div class="booking-grid">
+
+          <!-- FORM COLUMN -->
+          <div>
+            <div class="booking-form-card" id="booking-form">
+              <form id="bookingForm" novalidate>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Your name <span class="required" aria-label="required">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="phone">Phone number <span class="required" aria-label="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="716-555-1234" autocomplete="tel" required />
+                    <p class="form-hint">We'll text you to confirm.</p>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="address">Street address <span class="required" aria-label="required">*</span></label>
+                  <input type="text" id="address" name="address" placeholder="123 Main St, Williamsville, NY 14221" autocomplete="street-address" required />
+                  <p class="form-hint">Must be in Williamsville or Amherst, NY.</p>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email address <span style="color: var(--gray); font-weight: 400;">(optional)</span></label>
+                  <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="bin-count">Number of bins <span class="required" aria-label="required">*</span></label>
+                    <select id="bin-count" name="bin-count" required>
+                      <option value="" disabled selected>Select</option>
+                      <option value="1">1 bin</option>
+                      <option value="2">2 bins</option>
+                      <option value="3">3 bins</option>
+                      <option value="4">4 bins</option>
+                      <option value="5+">5+ bins</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="pickup-day">Garbage pickup day <span class="required" aria-label="required">*</span></label>
+                    <select id="pickup-day" name="pickup-day" required>
+                      <option value="" disabled selected>Select</option>
+                      <option>Monday</option>
+                      <option>Tuesday</option>
+                      <option>Wednesday</option>
+                      <option>Thursday</option>
+                      <option>Friday</option>
+                    </select>
+                    <p class="form-hint">We schedule cleaning after your pickup.</p>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Bin types <span class="required" aria-label="required">*</span></label>
+                  <div class="checkbox-group" role="group" aria-label="Select bin types">
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="bin-type" value="garbage" /> 🗑️ Garbage
+                    </label>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="bin-type" value="recycling" /> ♻️ Recycling
+                    </label>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="bin-type" value="compost" /> 🌿 Compost
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Choose your plan <span class="required" aria-label="required">*</span></label>
+                  <div class="plan-cards" role="radiogroup" aria-label="Select a plan">
+                    <label class="plan-radio">
+                      <input type="radio" name="plan" value="one-time" required />
+                      <div class="plan-radio-info">
+                        <strong>One-Time Wash — $35</strong>
+                        <span>Up to 2 bins. +$10 each extra bin.</span>
+                      </div>
+                    </label>
+                    <label class="plan-radio">
+                      <input type="radio" name="plan" value="summer" />
+                      <div class="plan-radio-info">
+                        <strong>Summer Fresh Plan — $69</strong>
+                        <span>July, August &amp; September. Up to 2 bins/visit. +$8 extra bin/visit.</span>
+                      </div>
+                    </label>
+                    <label class="plan-radio">
+                      <input type="radio" name="plan" value="block" />
+                      <div class="plan-radio-info">
+                        <strong>3-House Block Wash — $30/house</strong>
+                        <span>3+ neighbors. Up to 2 bins per house. Text us to coordinate.</span>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="notes">Anything else we should know? <span style="color: var(--gray); font-weight: 400;">(optional)</span></label>
+                  <textarea id="notes" name="notes" placeholder="e.g. gate code, bin location, neighbor coordination..."></textarea>
+                </div>
+
+                <div class="form-submit">
+                  <button type="submit" class="btn btn-lime btn-lg">Send Booking Request via Text &rarr;</button>
+                  <p class="form-hint" style="text-align: center; margin-top: 10px;">This opens your text message app with your info pre-filled. Hit send to complete your booking.</p>
+                </div>
+
+              </form>
+            </div>
+          </div>
+
+          <!-- SIDEBAR COLUMN -->
+          <div>
+            <div class="booking-rules" role="complementary" aria-label="Booking rules">
+              <h3>📋 Booking rules</h3>
+              <ul role="list">
+                <li>Bins must be empty before we arrive</li>
+                <li>Leave bins curbside after pickup</li>
+                <li>Williamsville &amp; Amherst addresses only</li>
+                <li>Venmo or cash after service</li>
+                <li>Broken or cracked bins cannot be cleaned</li>
+                <li>Bins with hazardous materials will be skipped</li>
+                <li>Overloaded bins cannot be cleaned</li>
+              </ul>
+            </div>
+
+            <div class="text-to-book" role="complementary" aria-label="Text to book option">
+              <h3>Rather just text us?</h3>
+              <p>No forms needed. Text WNY Bin Bros directly and we'll get you set up.</p>
+              <a href="sms:+17165550199?body=Hi%2C%20I%27d%20like%20to%20book%20a%20bin%20cleaning!" class="btn btn-lime">
+                💬 Text 716-555-0199
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true">🪣</span>
+        <span class="logo-text">WNY Bin Bros</span>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="flyer.html">Printable Flyer</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">Serving Williamsville &amp; Amherst, NY only. Venmo or cash after service. &copy; 2025 WNY Bin Bros.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Pre-select plan from URL param (e.g. booking.html?plan=summer)
+    const params = new URLSearchParams(window.location.search);
+    const planParam = params.get('plan');
+    if (planParam) {
+      const radio = document.querySelector(`input[name="plan"][value="${planParam}"]`);
+      if (radio) radio.checked = true;
+    }
+
+    // Build SMS body and open on submit
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name       = document.getElementById('name').value.trim();
+      const phone      = document.getElementById('phone').value.trim();
+      const address    = document.getElementById('address').value.trim();
+      const email      = document.getElementById('email').value.trim();
+      const binCount   = document.getElementById('bin-count').value;
+      const pickupDay  = document.getElementById('pickup-day').value;
+      const binTypes   = [...document.querySelectorAll('input[name="bin-type"]:checked')].map(c => c.value).join(', ');
+      const plan       = document.querySelector('input[name="plan"]:checked')?.value || '';
+      const notes      = document.getElementById('notes').value.trim();
+
+      // Basic validation
+      if (!name || !phone || !address || !binCount || !pickupDay || !binTypes || !plan) {
+        alert('Please fill in all required fields and select at least one bin type and a plan.');
+        return;
+      }
+
+      const planLabels = {
+        'one-time': 'One-Time Wash ($35)',
+        'summer':   'Summer Fresh Plan ($69)',
+        'block':    '3-House Block Wash ($30/house)'
+      };
+
+      let msg = `Hi WNY Bin Bros! I'd like to book a cleaning.\n\n`;
+      msg += `Name: ${name}\n`;
+      msg += `Phone: ${phone}\n`;
+      msg += `Address: ${address}\n`;
+      if (email) msg += `Email: ${email}\n`;
+      msg += `Bins: ${binCount} (${binTypes})\n`;
+      msg += `Pickup day: ${pickupDay}\n`;
+      msg += `Plan: ${planLabels[plan] || plan}\n`;
+      if (notes) msg += `Notes: ${notes}\n`;
+
+      const smsURL = `sms:+17165550199?body=${encodeURIComponent(msg)}`;
+      window.location.href = smsURL;
+    });
+  </script>
+
+</body>
+</html>
